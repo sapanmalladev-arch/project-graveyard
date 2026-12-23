@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; }
+body { background: linear-gradient(#0d0e22, #2b2a55 420px, #15172b); background-color: #15172b; color: #e9e8f5; font: 1.05rem/1.4 Alegreya, Georgia, serif; min-height: 100vh; }
+main { max-width: 1000px; margin: auto; padding: 1rem 1rem 4rem; text-align: center; position: relative; }
+.scene { width: 100%; height: 220px; display: block; }
+h1 { font: 700 clamp(3rem, 11vw, 6rem)/1 "Grenze Gotisch", serif; text-shadow: 0 0 24px #8f7ddb; }
+h2 { font: 700 1.7rem/1.05 "Grenze Gotisch", serif; }
+a { color: #cbb8ff; }
+.row { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+input, button { font: inherit; padding: .65rem .9rem; border-radius: 8px; border: 1px solid #5d5a92; }
+input { flex: 1 1 200px; background: #1d1e3a; color: #fff; }
+button { background: #cbb8ff; color: #171530; cursor: pointer; transition: transform .15s; }
+button:hover { transform: translateY(-2px); }
+.quiet { background: none; color: #b9b6d6; font-size: .9rem; padding: .2rem .6rem; }
+nav { display: flex; justify-content: center; gap: 1.5rem; }
+.yard { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2.5rem 1.5rem; margin-top: 2rem; }
+article { display: flex; flex-direction: column; align-items: center; gap: .4rem; animation: rise .8s ease-out both; }
+.stone { position: relative; width: 100%; max-width: 230px; min-height: 300px; flex: 1; color: #22243a; border-bottom: 16px solid #35533a; border-radius: 0 0 50% 50%; transition: transform .25s; }
+.stone:hover { transform: rotate(-2deg) translateY(-6px); }
+.stone > svg { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(8px 6px 6px #0008); }
+.words { position: relative; padding: 3.2rem 1.4rem 2.5rem; overflow-wrap: anywhere; }
+.words a { color: inherit; text-decoration: none; }
+.rip { font: 700 1.2rem "Grenze Gotisch", serif; letter-spacing: .15em; }
+.pop { display: inline-block; animation: pop .6s; }
+.fog { position: fixed; inset: auto -50% -40px; height: 120px; background: radial-gradient(closest-side, #b9b6ff18, transparent); pointer-events: none; z-index: 1; animation: drift 14s ease-in-out infinite alternate; }
+.bats { animation: fly 16s linear infinite; }
+.glow { animation: glow 4s ease-in-out infinite alternate; }
+.trap { position: absolute; left: -9999px; }
+.one { max-width: 280px; margin: 2rem auto; }
+main > h2 { margin-top: 3rem; }
+@keyframes rise { from { opacity: 0; transform: translateY(60px); } }
+@keyframes pop { 50% { transform: scale(2) rotate(40deg); } }
+@keyframes drift { from { transform: translateX(-20%); } to { transform: translateX(20%); } }
+@keyframes fly { from { transform: translate(-100px, 90px); } to { transform: translate(1100px, 30px); } }
+@keyframes glow { to { opacity: .28; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
